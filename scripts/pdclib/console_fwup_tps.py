@@ -36,9 +36,17 @@ class TpsUpdaterServodClient(console_fwup_common.ServodClient):
             "pdc_tps_fwup send_initiate "
             f"{base64.b64encode(data).decode('ascii')}"
         )
-        self._run_ec_command_get_output(
-            cmd, ["TPS_FWUP: Send Initiate complete"]
-        )
+
+        try:
+            self._run_ec_command_get_output(
+                cmd, ["TPS_FWUP: Send Initiate complete"]
+            )
+        except Exception as err:
+            raise RuntimeError(
+                "TFUi step failed. This can happen if the wrong "
+                "port in a dual-port PDC is targeted for update. "
+                "Try the other port."
+            ) from err
 
     def fwup_block(self, data: bytes):
         """Send block command via TFU"""
