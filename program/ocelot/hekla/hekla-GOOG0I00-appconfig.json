@@ -20,7 +20,7 @@
 		"end equipment": "Host",
 		"cpu": "Intel",
 		"header records": "TPS66994",
-		"timeStamp": "12-8-2026_21-34-15",
+		"timeStamp": "12-9-2026_11-30-23",
 		"toolBuildVersion": "2.39",
 		"sharedSettings": false,
 		"gui revision": "CA"
@@ -49,8 +49,8 @@
 								"name": "Customer Use Word 2",
 								"start position": 32,
 								"end position": 63,
-								"value (EDITABLE)": "0x30324930",
-								"value description": "0x30324930"
+								"value (EDITABLE)": "0x30334930",
+								"value description": "0x30334930"
 							}
 						]
 					},
@@ -1869,8 +1869,8 @@
 								"name": "Maximum Current",
 								"start position": 24,
 								"end position": 33,
-								"value (EDITABLE)": "0x12c",
-								"value description": "3 A"
+								"value (EDITABLE)": "0x96",
+								"value description": "1.5 A"
 							},
 							{
 								"name": "Voltage",
@@ -5999,15 +5999,15 @@
 								"name": "Number of I2C Common Events",
 								"start position": 24,
 								"end position": 31,
-								"value (EDITABLE)": "0x3f",
-								"value description": 63
+								"value (EDITABLE)": "0x46",
+								"value description": 70
 							},
 							{
 								"name": "I2C Event Start Index Port 1",
 								"start position": 32,
 								"end position": 39,
-								"value (EDITABLE)": "0x40",
-								"value description": 64
+								"value (EDITABLE)": "0x47",
+								"value description": 71
 							},
 							{
 								"name": "Number of I2C Port 1 Events",
@@ -6020,8 +6020,8 @@
 								"name": "I2C Event Start Index Port 2",
 								"start position": 48,
 								"end position": 55,
-								"value (EDITABLE)": "0x40",
-								"value description": 64
+								"value (EDITABLE)": "0x47",
+								"value description": 71
 							},
 							{
 								"name": "Number of I2C Port 2 Events",
@@ -6580,8 +6580,8 @@
 								"name": "Source PDP",
 								"start position": 104,
 								"end position": 110,
-								"value (EDITABLE)": "0xf",
-								"value description": "15 W"
+								"value (EDITABLE)": "0x8",
+								"value description": "8 W"
 							},
 							{
 								"name": "Source EPR PDP",
@@ -7098,8 +7098,8 @@
 								"name": "Sink Operational PDP",
 								"start position": 72,
 								"end position": 79,
-								"value (EDITABLE)": "0x2d",
-								"value description": "45 W"
+								"value (EDITABLE)": "0x41",
+								"value description": "65 W"
 							},
 							{
 								"name": "Sink Maximum PDP",
@@ -9317,8 +9317,8 @@
 								"name": "Customer Use Word 2",
 								"start position": 32,
 								"end position": 63,
-								"value (EDITABLE)": "0x30324930",
-								"value description": "0x30324930"
+								"value (EDITABLE)": "0x30334930",
+								"value description": "0x30334930"
 							}
 						]
 					},
@@ -11137,8 +11137,8 @@
 								"name": "Maximum Current",
 								"start position": 24,
 								"end position": 33,
-								"value (EDITABLE)": "0x12c",
-								"value description": "3 A"
+								"value (EDITABLE)": "0x96",
+								"value description": "1.5 A"
 							},
 							{
 								"name": "Voltage",
@@ -15267,15 +15267,15 @@
 								"name": "Number of I2C Common Events",
 								"start position": 24,
 								"end position": 31,
-								"value (EDITABLE)": "0x3f",
-								"value description": 63
+								"value (EDITABLE)": "0x46",
+								"value description": 70
 							},
 							{
 								"name": "I2C Event Start Index Port 1",
 								"start position": 32,
 								"end position": 39,
-								"value (EDITABLE)": "0x40",
-								"value description": 64
+								"value (EDITABLE)": "0x47",
+								"value description": 71
 							},
 							{
 								"name": "Number of I2C Port 1 Events",
@@ -15288,8 +15288,8 @@
 								"name": "I2C Event Start Index Port 2",
 								"start position": 48,
 								"end position": 55,
-								"value (EDITABLE)": "0x40",
-								"value description": 64
+								"value (EDITABLE)": "0x47",
+								"value description": 71
 							},
 							{
 								"name": "Number of I2C Port 2 Events",
@@ -15848,8 +15848,8 @@
 								"name": "Source PDP",
 								"start position": 104,
 								"end position": 110,
-								"value (EDITABLE)": "0xf",
-								"value description": "15 W"
+								"value (EDITABLE)": "0x8",
+								"value description": "8 W"
 							},
 							{
 								"name": "Source EPR PDP",
@@ -16366,8 +16366,8 @@
 								"name": "Sink Operational PDP",
 								"start position": 72,
 								"end position": 79,
-								"value (EDITABLE)": "0x2d",
-								"value description": "45 W"
+								"value (EDITABLE)": "0x41",
+								"value description": "65 W"
 							},
 							{
 								"name": "Sink Maximum PDP",
@@ -21540,6 +21540,335 @@
 						"value description": "0x0021"
 					}
 				]
+			},
+			{
+				"name": "Record Index 64",
+				"fields": [
+					{
+						"name": "Trigger Event",
+						"start position": 0,
+						"end position": 7,
+						"value (EDITABLE)": "0x71",
+						"value description": "I2C_CNTLR_EVENT__DP_SAFE_MODE_UU"
+					},
+					{
+						"name": "Data Length",
+						"start position": 8,
+						"end position": 12,
+						"value (EDITABLE)": "0x4",
+						"value description": "4"
+					},
+					{
+						"name": "Target Address Index",
+						"start position": 13,
+						"end position": 16,
+						"value (EDITABLE)": "0x0",
+						"value description": "0"
+					},
+					{
+						"name": "Priority",
+						"start position": 17,
+						"end position": 18,
+						"value (EDITABLE)": "0x0",
+						"value description": "0"
+					},
+					{
+						"name": "Orientation Independent",
+						"start position": 19,
+						"end position": 19,
+						"value (EDITABLE)": "0x1",
+						"value description": "true"
+					},
+					{
+						"name": "Data",
+						"start position": 24,
+						"end position": 511,
+						"value (EDITABLE)": "0x00000000",
+						"value description": "0x00000000"
+					}
+				]
+			},
+			{
+				"name": "Record Index 65",
+				"fields": [
+					{
+						"name": "Trigger Event",
+						"start position": 0,
+						"end position": 7,
+						"value (EDITABLE)": "0x56",
+						"value description": "I2C_CNTLR_EVENT__USB3_EVENT"
+					},
+					{
+						"name": "Data Length",
+						"start position": 8,
+						"end position": 12,
+						"value (EDITABLE)": "0x3",
+						"value description": "3"
+					},
+					{
+						"name": "Target Address Index",
+						"start position": 13,
+						"end position": 16,
+						"value (EDITABLE)": "0x0",
+						"value description": "0"
+					},
+					{
+						"name": "Priority",
+						"start position": 17,
+						"end position": 18,
+						"value (EDITABLE)": "0x0",
+						"value description": "0"
+					},
+					{
+						"name": "Orientation Independent",
+						"start position": 19,
+						"end position": 19,
+						"value (EDITABLE)": "0x0",
+						"value description": "false"
+					},
+					{
+						"name": "Data",
+						"start position": 24,
+						"end position": 511,
+						"value (EDITABLE)": "0x400000",
+						"value description": "0x400000"
+					}
+				]
+			},
+			{
+				"name": "Record Index 66",
+				"fields": [
+					{
+						"name": "Trigger Event",
+						"start position": 0,
+						"end position": 7,
+						"value (EDITABLE)": "0x57",
+						"value description": "I2C_CNTLR_EVENT__USB3_EVENT_UD"
+					},
+					{
+						"name": "Data Length",
+						"start position": 8,
+						"end position": 12,
+						"value (EDITABLE)": "0x3",
+						"value description": "3"
+					},
+					{
+						"name": "Target Address Index",
+						"start position": 13,
+						"end position": 16,
+						"value (EDITABLE)": "0x0",
+						"value description": "0"
+					},
+					{
+						"name": "Priority",
+						"start position": 17,
+						"end position": 18,
+						"value (EDITABLE)": "0x0",
+						"value description": "0"
+					},
+					{
+						"name": "Orientation Independent",
+						"start position": 19,
+						"end position": 19,
+						"value (EDITABLE)": "0x0",
+						"value description": "false"
+					},
+					{
+						"name": "Data",
+						"start position": 24,
+						"end position": 511,
+						"value (EDITABLE)": "0x408000",
+						"value description": "0x408000"
+					}
+				]
+			},
+			{
+				"name": "Record Index 67",
+				"fields": [
+					{
+						"name": "Trigger Event",
+						"start position": 0,
+						"end position": 7,
+						"value (EDITABLE)": "0x5",
+						"value description": "I2C_CNTLR_EVENT__DP_CONFIG_ACE"
+					},
+					{
+						"name": "Data Length",
+						"start position": 8,
+						"end position": 12,
+						"value (EDITABLE)": "0x4",
+						"value description": "4"
+					},
+					{
+						"name": "Target Address Index",
+						"start position": 13,
+						"end position": 16,
+						"value (EDITABLE)": "0x0",
+						"value description": "0"
+					},
+					{
+						"name": "Priority",
+						"start position": 17,
+						"end position": 18,
+						"value (EDITABLE)": "0x0",
+						"value description": "0"
+					},
+					{
+						"name": "Orientation Independent",
+						"start position": 19,
+						"end position": 19,
+						"value (EDITABLE)": "0x0",
+						"value description": "false"
+					},
+					{
+						"name": "Data",
+						"start position": 24,
+						"end position": 511,
+						"value (EDITABLE)": "0xc0800000",
+						"value description": "0xc0800000"
+					}
+				]
+			},
+			{
+				"name": "Record Index 68",
+				"fields": [
+					{
+						"name": "Trigger Event",
+						"start position": 0,
+						"end position": 7,
+						"value (EDITABLE)": "0x6",
+						"value description": "I2C_CNTLR_EVENT__DP_CONFIG_ACE_UD"
+					},
+					{
+						"name": "Data Length",
+						"start position": 8,
+						"end position": 12,
+						"value (EDITABLE)": "0x4",
+						"value description": "4"
+					},
+					{
+						"name": "Target Address Index",
+						"start position": 13,
+						"end position": 16,
+						"value (EDITABLE)": "0x0",
+						"value description": "0"
+					},
+					{
+						"name": "Priority",
+						"start position": 17,
+						"end position": 18,
+						"value (EDITABLE)": "0x0",
+						"value description": "0"
+					},
+					{
+						"name": "Orientation Independent",
+						"start position": 19,
+						"end position": 19,
+						"value (EDITABLE)": "0x0",
+						"value description": "false"
+					},
+					{
+						"name": "Data",
+						"start position": 24,
+						"end position": 511,
+						"value (EDITABLE)": "0xc0808000",
+						"value description": "0xc0808000"
+					}
+				]
+			},
+			{
+				"name": "Record Index 69",
+				"fields": [
+					{
+						"name": "Trigger Event",
+						"start position": 0,
+						"end position": 7,
+						"value (EDITABLE)": "0x7",
+						"value description": "I2C_CNTLR_EVENT__DP_CONFIG_BDF"
+					},
+					{
+						"name": "Data Length",
+						"start position": 8,
+						"end position": 12,
+						"value (EDITABLE)": "0x4",
+						"value description": "4"
+					},
+					{
+						"name": "Target Address Index",
+						"start position": 13,
+						"end position": 16,
+						"value (EDITABLE)": "0x0",
+						"value description": "0"
+					},
+					{
+						"name": "Priority",
+						"start position": 17,
+						"end position": 18,
+						"value (EDITABLE)": "0x0",
+						"value description": "0"
+					},
+					{
+						"name": "Orientation Independent",
+						"start position": 19,
+						"end position": 19,
+						"value (EDITABLE)": "0x0",
+						"value description": "false"
+					},
+					{
+						"name": "Data",
+						"start position": 24,
+						"end position": 511,
+						"value (EDITABLE)": "0xc0c00000",
+						"value description": "0xc0c00000"
+					}
+				]
+			},
+			{
+				"name": "Record Index 70",
+				"fields": [
+					{
+						"name": "Trigger Event",
+						"start position": 0,
+						"end position": 7,
+						"value (EDITABLE)": "0x8",
+						"value description": "I2C_CNTLR_EVENT__DP_CONFIG_BDF_UD"
+					},
+					{
+						"name": "Data Length",
+						"start position": 8,
+						"end position": 12,
+						"value (EDITABLE)": "0x4",
+						"value description": "4"
+					},
+					{
+						"name": "Target Address Index",
+						"start position": 13,
+						"end position": 16,
+						"value (EDITABLE)": "0x0",
+						"value description": "0"
+					},
+					{
+						"name": "Priority",
+						"start position": 17,
+						"end position": 18,
+						"value (EDITABLE)": "0x0",
+						"value description": "0"
+					},
+					{
+						"name": "Orientation Independent",
+						"start position": 19,
+						"end position": 19,
+						"value (EDITABLE)": "0x0",
+						"value description": "false"
+					},
+					{
+						"name": "Data",
+						"start position": 24,
+						"end position": 511,
+						"value (EDITABLE)": "0xc0c08000",
+						"value description": "0xc0c08000"
+					}
+				]
 			}
 		],
 		"configuration mapping": {
@@ -21669,6 +21998,27 @@
 			],
 			"Configuration 31": [
 				"Record Index 63"
+			],
+			"Configuration 32": [
+				"Record Index 64"
+			],
+			"Configuration 33": [
+				"Record Index 65"
+			],
+			"Configuration 34": [
+				"Record Index 66"
+			],
+			"Configuration 35": [
+				"Record Index 67"
+			],
+			"Configuration 36": [
+				"Record Index 68"
+			],
+			"Configuration 37": [
+				"Record Index 69"
+			],
+			"Configuration 38": [
+				"Record Index 70"
 			]
 		},
 		"configuration port mapping": {
@@ -21706,7 +22056,14 @@
 				"Configuration 28",
 				"Configuration 29",
 				"Configuration 30",
-				"Configuration 31"
+				"Configuration 31",
+				"Configuration 32",
+				"Configuration 33",
+				"Configuration 34",
+				"Configuration 35",
+				"Configuration 36",
+				"Configuration 37",
+				"Configuration 38"
 			]
 		}
 	}
