@@ -2,6 +2,91 @@
 
 **Project name: Skywalker**
 
+**Version: 16.22.4**
+
+**Release Date: 2026/11/30**
+
+**File name: rts5453P_Google_Skywalker_V16.22.4_20261130.bin**
+
+**Check sum: 0x00F068EB**
+
+**Config Layout: ConfigLayout_google_20251114_V04.xlsx**
+
+**GPIO Configurations:**
+
+|        | **Smbus Address** | **Retimer Address** | **PCH Address** | **Retimer PWR_EN** | **Retimer RESET_N** |
+|--------|-------------------|---------------------|-----------------|--------------------|---------------------|
+| **PA** | **0x67**          | **N/A**             | **0x69**        | **N/A**            | **N/A**             |
+| **PB** | **0x66**          | **N/A**             | **0x68**        | **N/A**            | **N/A**             |
+
+**New Features**
+
+-   Based on v0.69.4, change version to v16.22.4
+
+**Impacts/Changes**
+
+-   N/A
+
+-   Performance Improvement: N/A
+
+**Bug Fixes**
+
+-   N/A
+
+**Known Issues**
+
+-   Known issues 1: https://partnerissuetracker.corp.google.com/u/1/issues/544832248 - U4 function is lost after S5 to S0 with the OWCTB4DKG11P dock, caused by the S5 resume re-enter mode change.
+
+**Workarounds**
+
+-   Workaround 1: N/A
+
+***
+
+**Version: 0.69.4**
+
+**Release Date: 2026/11/30**
+
+**File name: rts5453P_Google_Skywalker_V0.69_20261130.bin**
+
+**Check sum: 0x00F0B722**
+
+**Config Layout: ConfigLayout_google_20251114_V04.xlsx**
+
+**GPIO Configurations:**
+
+|        | **Smbus Address** | **Retimer Address** | **PCH Address** | **Retimer PWR_EN** | **Retimer RESET_N** |
+|--------|-------------------|---------------------|-----------------|--------------------|---------------------|
+| **PA** | **0x67**          | **N/A**             | **0x69**        | **N/A**            | **N/A**             |
+| **PB** | **0x66**          | **N/A**             | **0x68**        | **N/A**            | **N/A**             |
+
+**New Features**
+
+-   https://partnerissuetracker.corp.google.com/u/1/issues/538251933 - Added ability to set the priority of enter mode through config.
+
+**Impacts/Changes**
+
+-   https://partnerissuetracker.corp.google.com/u/1/issues/544832248 - Adjust S5 resume to use re-enter mode instead of re-connect.
+    -   This change may cause capability issues. With the OWCTB4DKG11P dock, U4 function is lost after S5 to S0.
+
+-   Performance Improvement: N/A
+
+**Bug Fixes**
+
+-   https://partnerissuetracker.corp.google.com/u/1/issues/553203114 - Fix the issue where connecting SNK-DTS to a non-CCD port affects system boot.
+
+-   https://partnerissuetracker.corp.google.com/u/1/issues/545482676 - Fix the issue where SET_TPC_RP causes disconnection.
+
+**Known Issues**
+
+-   Known issues 1: https://partnerissuetracker.corp.google.com/u/1/issues/544832248 - U4 function is lost after S5 to S0 with the OWCTB4DKG11P dock, caused by the S5 resume re-enter mode change.
+
+**Workarounds**
+
+-   Workaround 1: N/A
+
+***
+
 **Version: 16.21.4**
 
 **Release Date: 2026/09/04**
