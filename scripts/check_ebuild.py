@@ -151,7 +151,7 @@ def check_package_consistency(
         "%d.%d.%d" % embedded_data["hash_file"]["ver"] == package_ver
     ), "Hash file version does not match package version"
     assert (
-        "%d.%d.%d" % embedded_data["fw_binary"][0:3] == package_ver
+        "%d.%d.%d" % embedded_data["fw_binary"].as_tuple() == package_ver
     ), "FW binary version does not match package version"
 
     # Ensure config name in hash file (optional) and FW binary match package
@@ -170,17 +170,17 @@ def check_package_consistency(
 
         # FW binary config name and hash file config name must be exact matches
         assert (
-            embedded_data["fw_binary"][3]
+            embedded_data["fw_binary"].project_name
             == embedded_data["hash_file"]["config_name"]
         ), (
             f"Hash file config name and FW binary config do not match "
             f"({embedded_data['hash_file']['config_name']} != "
-            f"{embedded_data['fw_binary'][3]})"
+            f"{embedded_data['fw_binary'].project_name})"
         )
 
     try:
         package_config.compare_id_and_variant(
-            pdclib.common.ConfigName(embedded_data["fw_binary"][3])
+            pdclib.common.ConfigName(embedded_data["fw_binary"].project_name)
         )
     except AssertionError as err:
         raise AssertionError(

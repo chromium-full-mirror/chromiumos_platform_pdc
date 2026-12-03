@@ -5,7 +5,19 @@
 """Test the cehck_ebuild.py script"""
 
 import check_ebuild
+from pdclib import fw_ver
 import pytest
+
+
+def _make_fw_ver(major: int, minor: int, patch: int, project_name: str):
+    return fw_ver.PdcFwVer(
+        major,
+        minor,
+        patch,
+        project_name,
+        fw_ver.PdcVendor.RTK,
+        fw_ver.PdcFwSeries.RTK_RELEASE,
+    )
 
 
 def test_check_package_consistency():
@@ -21,7 +33,7 @@ def test_check_package_consistency():
                 "ver": (1, 2, 3),
                 "config_name": "GOOGXY00",
             },
-            "fw_binary": (1, 2, 3, "GOOGXY00"),
+            "fw_binary": _make_fw_ver(1, 2, 3, "GOOGXY00"),
         },
     )
 
@@ -35,7 +47,7 @@ def test_check_package_consistency():
                 "ver": (1, 2, 3),
                 "config_name": "GOOGXY10",
             },
-            "fw_binary": (1, 2, 3, "GOOGXY10"),
+            "fw_binary": _make_fw_ver(1, 2, 3, "GOOGXY10"),
         },
     )
 
@@ -50,7 +62,7 @@ def test_check_package_consistency():
                 "ver": (1, 2, 3),
                 "config_name": None,
             },
-            "fw_binary": (1, 2, 3, "GOOGXY10"),
+            "fw_binary": _make_fw_ver(1, 2, 3, "GOOGXY10"),
         },
     )
 
@@ -68,7 +80,7 @@ def test_check_package_consistency():
                     "ver": (1, 2, 9),
                     "config_name": "GOOGXY00",
                 },
-                "fw_binary": (1, 2, 3, "GOOGXY00"),
+                "fw_binary": _make_fw_ver(1, 2, 3, "GOOGXY00"),
             },
         )
 
@@ -82,7 +94,7 @@ def test_check_package_consistency():
                     "ver": (1, 2, 3),
                     "config_name": "GOOGXY00",
                 },
-                "fw_binary": (1, 2, 9, "GOOGXY00"),
+                "fw_binary": _make_fw_ver(1, 2, 9, "GOOGXY00"),
             },
         )
 
@@ -96,7 +108,7 @@ def test_check_package_consistency():
                     "ver": (1, 2, 3),
                     "config_name": "GOOGXY01",
                 },
-                "fw_binary": (1, 2, 3, "GOOGXY00"),
+                "fw_binary": _make_fw_ver(1, 2, 3, "GOOGXY00"),
             },
         )
 
@@ -110,7 +122,7 @@ def test_check_package_consistency():
                     "ver": (1, 2, 3),
                     "config_name": None,
                 },
-                "fw_binary": (1, 2, 3, "GOOGXY01"),
+                "fw_binary": _make_fw_ver(1, 2, 3, "GOOGXY01"),
             },
         )
 
@@ -125,7 +137,7 @@ def test_check_package_consistency():
                     "ver": (1, 2, 3),
                     "config_name": "GOOGXY00",
                 },
-                "fw_binary": (1, 2, 3, "GOOGXY00"),
+                "fw_binary": _make_fw_ver(1, 2, 3, "GOOGXY00"),
             },
         )
 
@@ -139,7 +151,7 @@ def test_check_package_consistency():
                     "ver": (1, 2, 3),
                     "config_name": "GOOGXY00",
                 },
-                "fw_binary": (1, 2, 3, "GOOGXY00"),
+                "fw_binary": _make_fw_ver(1, 2, 3, "GOOGXY00"),
             },
         )
 
@@ -156,6 +168,6 @@ def test_check_package_consistency():
                     "ver": (1, 2, 3),
                     "config_name": "GOOGXY10",
                 },
-                "fw_binary": (1, 2, 3, "GOOGXY20"),
+                "fw_binary": _make_fw_ver(1, 2, 3, "GOOGXY20"),
             },
         )
