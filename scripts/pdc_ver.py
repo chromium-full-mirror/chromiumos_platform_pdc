@@ -9,87 +9,29 @@ import argparse
 from pathlib import Path
 import sys
 
-# pylint: disable=import-modules-only
-from pdclib import rtk_utils
-from pdclib import ti_utils
-from pdclib.ti_constants import TiHeader
-
-
-TI_HEADERS = (
-    TiHeader.TFU_BUNDLE_TYPE_A,
-    TiHeader.TFU_BUNDLE_TYPE_B,
-    TiHeader.APPCONFIG_SECTION,
-)
-
-
-def detect_type(path: Path) -> str:
-    """Detect the type of PDC firmware image."""
-
-    # Check headers for TI
-    with open(path, "rb") as f:
-        header = f.read(4)
-    if header in TI_HEADERS:
-        return "TI"
-
-    # Check size for RTK
-    size = path.stat().st_size
-    if size == rtk_utils.RtkFwOffset.TOTAL_SIZE:
-        return "RTK_FW"
-    if size == rtk_utils.RtkFwOffset.CONFIG_RANGE_LENGTH:
-        return "RTK_CFG"
-
-    return "UNKNOWN"
+from pdclib import pdc_image
 
 
 def main(argv: list[str] | None = None) -> int:
+    """Parse CLI args and print PDC firmware version info."""
     parser = argparse.ArgumentParser(
         description="Report PDC FW version and project name"
     )
     parser.add_argument("image", type=Path, help="Path to PDC FW image")
     args = parser.parse_args(argv)
 
-    if not args.image.exists():
+    try:
+        ver = pdc_image.parse_pdc_fw_image(args.image)
+    except FileNotFoundError:
         print(f"Error: File {args.image} does not exist", file=sys.stderr)
         return 1
-
-    img_type = detect_type(args.image)
-
-    if img_type == "TI":
-        try:
-            ver = ti_utils.read_base_fw_ver_and_proj_name(args.image)
-            print(ver)
-        except Exception as e:  # pylint: disable=broad-except
-            raise RuntimeError(f"Error parsing TI image {args.image}") from e
-
-    elif img_type == "RTK_FW":
-        try:
-            fw = rtk_utils.RtkFwBinary(args.image)
-            ver = fw.get_version()
-            print(ver)
-            if not fw.verify_crc32():
-                raise ValueError(
-                    f"CRC32 invalid. Expected 0x{fw.get_file_crc32():08x}, "
-                    f"but calculated 0x{fw.calc_crc32():08x}"
-                )
-        except Exception as e:  # pylint: disable=broad-except
-            raise RuntimeError(f"Error parsing RTK image {args.image}") from e
-
-    elif img_type == "RTK_CFG":
-        try:
-            cfg = rtk_utils.RtkConfigFragment(args.image)
-            print(cfg.get_version())
-        except Exception as e:  # pylint: disable=broad-except
-            raise RuntimeError(
-                f"Error parsing RTK config fragment {args.image}"
-            ) from e
-
-    else:
-        print(
-            f"Error: Could not autodetect image type for {args.image}",
-            file=sys.stderr,
-        )
+    except pdc_image.UnknownImageTypeError as e:
+        print(f"Error: {e}", file=sys.stderr)
         return 1
+    except Exception as e:  # pylint: disable=broad-except
+        raise RuntimeError(f"Error parsing image {args.image}") from e
 
+    print(ver)
     return 0
 
 
