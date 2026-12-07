@@ -16,6 +16,9 @@ from pdclib import rtk_utils
 from pdclib import ti_utils
 
 
+PDC_CBFS_PREFIXES = ("rts54", "tps6699")
+
+
 class ApFwConstants(enum.IntEnum):
     """Constants used in AP FW / CBFS binaries"""
 
@@ -96,6 +99,17 @@ class CbfsTool:
 
         self.l.debug("Found cbfstool at '%s'", path)
 
+    def _check_file_exists(self, path: Path) -> None:
+        """Raises FileNotFoundError if the target path does not exist."""
+        if not path.exists():
+            raise FileNotFoundError(str(path))
+
+    def _execute_cbfstool_command(self, cmd: list[str]) -> str:
+        """Executes cbfstool with the given arguments and returns stdout."""
+        return subprocess.check_output(
+            [str(self.cbfstool_path), *cmd],
+        ).decode("ascii")
+
     def list_contents(self, ap_fw_path: Path, region: str) -> List[dict]:
         """List the files in a given CBFS region
 
@@ -104,17 +118,16 @@ class CbfsTool:
                        layout`)
         :returns: A list of dictionaries, one for each file.
         """
-        if not ap_fw_path.exists():
-            raise FileNotFoundError(str(ap_fw_path))
+        self._check_file_exists(ap_fw_path)
 
-        cbfs_contents = subprocess.check_output(
-            [self.cbfstool_path, ap_fw_path, "print", "-r", region, "-k"],
-        ).decode("ascii")
+        cbfs_contents = self._execute_cbfstool_command(
+            [str(ap_fw_path), "print", "-r", region, "-k"]
+        )
 
         files = []
 
         self.l.debug("Contents of '%s':", ap_fw_path)
-        for i, row in enumerate(cbfs_contents.split("\n")):
+        for i, row in enumerate(cbfs_contents.splitlines()):
             if i == 0 or not row.strip():
                 continue
 
@@ -147,22 +160,19 @@ class CbfsTool:
         :param cbfs_filename: The filename within CBFS to extract
         :param outpath: A path to write the extracted file
         """
-        if not ap_fw_path.exists():
-            raise FileNotFoundError(str(ap_fw_path))
+        self._check_file_exists(ap_fw_path)
 
-        subprocess.check_output(
+        self._execute_cbfstool_command(
             [
-                self.cbfstool_path,
-                ap_fw_path,
+                str(ap_fw_path),
                 "extract",
                 "-r",
                 region,
                 "-n",
-                cbfs_filename,
+                str(cbfs_filename),
                 "-f",
-                outpath,
-            ],
-            stderr=subprocess.DEVNULL,
+                str(outpath),
+            ]
         )
 
     def read(self, ap_fw_path: Path, region: str, outpath: Path):
@@ -172,28 +182,24 @@ class CbfsTool:
         :param region: The CBFS region to read out
         :param outpath: A path to write the extracted data
         """
-        if not ap_fw_path.exists():
-            raise FileNotFoundError(str(ap_fw_path))
+        self._check_file_exists(ap_fw_path)
 
-        subprocess.check_output(
+        self._execute_cbfstool_command(
             [
-                self.cbfstool_path,
-                ap_fw_path,
+                str(ap_fw_path),
                 "read",
                 "-r",
                 region,
                 "-f",
-                outpath,
-            ],
-            stderr=subprocess.DEVNULL,
+                str(outpath),
+            ]
         )
 
     def create(self, ap_fw_path: Path, regions: list[str], fmap: Path):
         """Create new CBFS filesystem(s)"""
-        subprocess.check_output(
+        self._execute_cbfstool_command(
             [
-                self.cbfstool_path,
-                ap_fw_path,
+                str(ap_fw_path),
                 "create",
                 "-M",
                 str(fmap),
@@ -211,17 +217,12 @@ class CbfsTool:
         typ: str = "raw",
     ):
         """Insert (add) a file to CBFS"""
+        self._check_file_exists(ap_fw_path)
+        self._check_file_exists(outside_path)
 
-        if not ap_fw_path.exists():
-            raise FileNotFoundError(str(ap_fw_path))
-
-        if not outside_path.exists():
-            raise FileNotFoundError(str(outside_path))
-
-        subprocess.check_output(
+        self._execute_cbfstool_command(
             [
-                self.cbfstool_path,
-                ap_fw_path,
+                str(ap_fw_path),
                 "add",
                 "-r",
                 region,
@@ -231,62 +232,51 @@ class CbfsTool:
                 cbfs_filename,
                 "-t",
                 typ,
-            ],
+            ]
         )
 
     def write(self, ap_fw_path: Path, region: str, outside_path: Path):
         """Insert raw data into a region"""
+        self._check_file_exists(ap_fw_path)
+        self._check_file_exists(outside_path)
 
-        if not ap_fw_path.exists():
-            raise FileNotFoundError(str(ap_fw_path))
-
-        if not outside_path.exists():
-            raise FileNotFoundError(str(outside_path))
-
-        subprocess.check_output(
+        self._execute_cbfstool_command(
             [
-                self.cbfstool_path,
-                ap_fw_path,
+                str(ap_fw_path),
                 "write",
                 "-r",
                 region,
                 "-f",
                 str(outside_path),
-            ],
+            ]
         )
 
     def remove(self, ap_fw_path: Path, region: str, cbfs_filename: str):
         """Remove a file from CBFS"""
+        self._check_file_exists(ap_fw_path)
 
-        if not ap_fw_path.exists():
-            raise FileNotFoundError(str(ap_fw_path))
-
-        subprocess.check_output(
+        self._execute_cbfstool_command(
             [
-                self.cbfstool_path,
-                ap_fw_path,
+                str(ap_fw_path),
                 "remove",
                 "-r",
                 region,
                 "-n",
                 cbfs_filename,
-            ],
+            ]
         )
 
     def compact(self, ap_fw_path: Path, region: str):
         """Compact (defragment) a CBFS region"""
+        self._check_file_exists(ap_fw_path)
 
-        if not ap_fw_path.exists():
-            raise FileNotFoundError(str(ap_fw_path))
-
-        subprocess.check_output(
+        self._execute_cbfstool_command(
             [
-                self.cbfstool_path,
-                ap_fw_path,
+                str(ap_fw_path),
                 "compact",
                 "-r",
                 region,
-            ],
+            ]
         )
 
 
@@ -444,9 +434,7 @@ def search_pdc_fw_images(
     """
 
     def filter_pdc_fw(s: str) -> bool:
-        return (
-            s.startswith("rts54") or s.startswith("tps6699")
-        ) and s.endswith(".bin")
+        return s.lower().startswith(PDC_CBFS_PREFIXES) and s.endswith(".bin")
 
     # Find PDC FWs in image
     detected_fw = {
