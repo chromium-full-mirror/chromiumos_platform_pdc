@@ -20,9 +20,10 @@
 		"end equipment": "Host",
 		"cpu": "Intel",
 		"header records": "TPS66994",
-		"timeStamp": "8-7-2026_17-46-45",
-		"toolBuildVersion": "2.38",
-		"sharedSettings": false
+		"timeStamp": "12-8-2026_21-34-15",
+		"toolBuildVersion": "2.39",
+		"sharedSettings": false,
+		"gui revision": "CA"
 	},
 	"host interface registers": {
 		"global registers": [],
@@ -48,8 +49,8 @@
 								"name": "Customer Use Word 2",
 								"start position": 32,
 								"end position": 63,
-								"value (EDITABLE)": "0x30314930",
-								"value description": "0x30314930"
+								"value (EDITABLE)": "0x30324930",
+								"value description": "0x30324930"
 							}
 						]
 					},
@@ -1263,6 +1264,13 @@
 								"value description": "False"
 							},
 							{
+								"name": "EasyRidge_Enablement",
+								"start position": 89,
+								"end position": 89,
+								"value (EDITABLE)": "0x0",
+								"value description": "Normal functionality of respective TBTcontrollerType"
+							},
+							{
 								"name": "Sx To Exit Alt Mode",
 								"start position": 96,
 								"end position": 98,
@@ -1294,8 +1302,8 @@
 								"name": "S4orS5RetimerPowerSaving",
 								"start position": 106,
 								"end position": 107,
-								"value (EDITABLE)": "0x0",
-								"value description": "Disabled"
+								"value (EDITABLE)": "0x1",
+								"value description": "Enabled"
 							},
 							{
 								"name": "Allow I2C4 access",
@@ -4784,6 +4792,13 @@
 								"value description": "False"
 							},
 							{
+								"name": "SBUMuxDelay",
+								"start position": 136,
+								"end position": 143,
+								"value (EDITABLE)": "0x0",
+								"value description": "0  S"
+							},
+							{
 								"name": "tHPD Delay",
 								"start position": 168,
 								"end position": 175,
@@ -5830,8 +5845,8 @@
 								"name": "ReconfigProcRetSxToS0Transition",
 								"start position": 31,
 								"end position": 31,
-								"value (EDITABLE)": "0x0",
-								"value description": "False"
+								"value (EDITABLE)": "0x1",
+								"value description": "True"
 							}
 						]
 					},
@@ -5984,15 +5999,15 @@
 								"name": "Number of I2C Common Events",
 								"start position": 24,
 								"end position": 31,
-								"value (EDITABLE)": "0x38",
-								"value description": 56
+								"value (EDITABLE)": "0x3f",
+								"value description": 63
 							},
 							{
 								"name": "I2C Event Start Index Port 1",
 								"start position": 32,
 								"end position": 39,
-								"value (EDITABLE)": "0x39",
-								"value description": 57
+								"value (EDITABLE)": "0x40",
+								"value description": 64
 							},
 							{
 								"name": "Number of I2C Port 1 Events",
@@ -6005,8 +6020,8 @@
 								"name": "I2C Event Start Index Port 2",
 								"start position": 48,
 								"end position": 55,
-								"value (EDITABLE)": "0x39",
-								"value description": 57
+								"value (EDITABLE)": "0x40",
+								"value description": 64
 							},
 							{
 								"name": "Number of I2C Port 2 Events",
@@ -7286,8 +7301,8 @@
 								"name": "Output Enable",
 								"start position": 3,
 								"end position": 3,
-								"value (EDITABLE)": "0x0",
-								"value description": "False"
+								"value (EDITABLE)": "0x1",
+								"value description": "True"
 							},
 							{
 								"name": "Output Enable",
@@ -7601,8 +7616,8 @@
 								"name": "Open Drain Enable",
 								"start position": 99,
 								"end position": 99,
-								"value (EDITABLE)": "0x1",
-								"value description": "True"
+								"value (EDITABLE)": "0x0",
+								"value description": "False"
 							},
 							{
 								"name": "Open Drain Enable",
@@ -8231,8 +8246,8 @@
 								"name": "GPIO 3 Mux",
 								"start position": 312,
 								"end position": 319,
-								"value (EDITABLE)": "0x0",
-								"value description": "Not connected"
+								"value (EDITABLE)": "0x1",
+								"value description": "GPIO function"
 							},
 							{
 								"name": "GPIO 4 Mux",
@@ -9113,8 +9128,8 @@
 								"name": "GPIOP0 3 Mapped Event",
 								"start position": 72,
 								"end position": 79,
-								"value (EDITABLE)": "0x0",
-								"value description": "Disable"
+								"value (EDITABLE)": "0x25",
+								"value description": "retimer_force_pwr_event_port1 (37)"
 							},
 							{
 								"name": "GPIOP0 4 Mapped Event",
@@ -9302,8 +9317,8 @@
 								"name": "Customer Use Word 2",
 								"start position": 32,
 								"end position": 63,
-								"value (EDITABLE)": "0x30314930",
-								"value description": "0x30314930"
+								"value (EDITABLE)": "0x30324930",
+								"value description": "0x30324930"
 							}
 						]
 					},
@@ -10517,6 +10532,13 @@
 								"value description": "False"
 							},
 							{
+								"name": "EasyRidge_Enablement",
+								"start position": 89,
+								"end position": 89,
+								"value (EDITABLE)": "0x0",
+								"value description": "Normal functionality of respective TBTcontrollerType"
+							},
+							{
 								"name": "Sx To Exit Alt Mode",
 								"start position": 96,
 								"end position": 98,
@@ -10548,8 +10570,8 @@
 								"name": "S4orS5RetimerPowerSaving",
 								"start position": 106,
 								"end position": 107,
-								"value (EDITABLE)": "0x0",
-								"value description": "Disabled"
+								"value (EDITABLE)": "0x1",
+								"value description": "Enabled"
 							},
 							{
 								"name": "Allow I2C4 access",
@@ -14038,6 +14060,13 @@
 								"value description": "False"
 							},
 							{
+								"name": "SBUMuxDelay",
+								"start position": 136,
+								"end position": 143,
+								"value (EDITABLE)": "0x0",
+								"value description": "0  S"
+							},
+							{
 								"name": "tHPD Delay",
 								"start position": 168,
 								"end position": 175,
@@ -15084,8 +15113,8 @@
 								"name": "ReconfigProcRetSxToS0Transition",
 								"start position": 31,
 								"end position": 31,
-								"value (EDITABLE)": "0x0",
-								"value description": "False"
+								"value (EDITABLE)": "0x1",
+								"value description": "True"
 							}
 						]
 					},
@@ -15238,15 +15267,15 @@
 								"name": "Number of I2C Common Events",
 								"start position": 24,
 								"end position": 31,
-								"value (EDITABLE)": "0x38",
-								"value description": 56
+								"value (EDITABLE)": "0x3f",
+								"value description": 63
 							},
 							{
 								"name": "I2C Event Start Index Port 1",
 								"start position": 32,
 								"end position": 39,
-								"value (EDITABLE)": "0x39",
-								"value description": 57
+								"value (EDITABLE)": "0x40",
+								"value description": 64
 							},
 							{
 								"name": "Number of I2C Port 1 Events",
@@ -15259,8 +15288,8 @@
 								"name": "I2C Event Start Index Port 2",
 								"start position": 48,
 								"end position": 55,
-								"value (EDITABLE)": "0x39",
-								"value description": 57
+								"value (EDITABLE)": "0x40",
+								"value description": 64
 							},
 							{
 								"name": "Number of I2C Port 2 Events",
@@ -16540,8 +16569,8 @@
 								"name": "Output Enable",
 								"start position": 3,
 								"end position": 3,
-								"value (EDITABLE)": "0x0",
-								"value description": "False"
+								"value (EDITABLE)": "0x1",
+								"value description": "True"
 							},
 							{
 								"name": "Output Enable",
@@ -16855,8 +16884,8 @@
 								"name": "Open Drain Enable",
 								"start position": 99,
 								"end position": 99,
-								"value (EDITABLE)": "0x1",
-								"value description": "True"
+								"value (EDITABLE)": "0x0",
+								"value description": "False"
 							},
 							{
 								"name": "Open Drain Enable",
@@ -17485,8 +17514,8 @@
 								"name": "GPIO 3 Mux",
 								"start position": 312,
 								"end position": 319,
-								"value (EDITABLE)": "0x0",
-								"value description": "Not connected"
+								"value (EDITABLE)": "0x1",
+								"value description": "GPIO function"
 							},
 							{
 								"name": "GPIO 4 Mux",
@@ -18367,8 +18396,8 @@
 								"name": "GPIOP0 3 Mapped Event",
 								"start position": 72,
 								"end position": 79,
-								"value (EDITABLE)": "0x0",
-								"value description": "Disable"
+								"value (EDITABLE)": "0x25",
+								"value description": "retimer_force_pwr_event_port1 (37)"
 							},
 							{
 								"name": "GPIOP0 4 Mapped Event",
@@ -20626,6 +20655,335 @@
 						"name": "Trigger Event",
 						"start position": 0,
 						"end position": 7,
+						"value (EDITABLE)": "0x2",
+						"value description": "I2C_CNTLR_EVENT__ATTACH_UD"
+					},
+					{
+						"name": "Data Length",
+						"start position": 8,
+						"end position": 12,
+						"value (EDITABLE)": "0x2",
+						"value description": "2"
+					},
+					{
+						"name": "Target Address Index",
+						"start position": 13,
+						"end position": 16,
+						"value (EDITABLE)": "0x1",
+						"value description": "1"
+					},
+					{
+						"name": "Priority",
+						"start position": 17,
+						"end position": 18,
+						"value (EDITABLE)": "0x0",
+						"value description": "0"
+					},
+					{
+						"name": "Orientation Independent",
+						"start position": 19,
+						"end position": 19,
+						"value (EDITABLE)": "0x0",
+						"value description": "false"
+					},
+					{
+						"name": "Data",
+						"start position": 24,
+						"end position": 511,
+						"value (EDITABLE)": "0x0801",
+						"value description": "0x0801"
+					}
+				]
+			},
+			{
+				"name": "Record Index 46",
+				"fields": [
+					{
+						"name": "Trigger Event",
+						"start position": 0,
+						"end position": 7,
+						"value (EDITABLE)": "0x56",
+						"value description": "I2C_CNTLR_EVENT__USB3_EVENT_UU"
+					},
+					{
+						"name": "Data Length",
+						"start position": 8,
+						"end position": 12,
+						"value (EDITABLE)": "0x2",
+						"value description": "2"
+					},
+					{
+						"name": "Target Address Index",
+						"start position": 13,
+						"end position": 16,
+						"value (EDITABLE)": "0x1",
+						"value description": "1"
+					},
+					{
+						"name": "Priority",
+						"start position": 17,
+						"end position": 18,
+						"value (EDITABLE)": "0x0",
+						"value description": "0"
+					},
+					{
+						"name": "Orientation Independent",
+						"start position": 19,
+						"end position": 19,
+						"value (EDITABLE)": "0x0",
+						"value description": "false"
+					},
+					{
+						"name": "Data",
+						"start position": 24,
+						"end position": 511,
+						"value (EDITABLE)": "0x0801",
+						"value description": "0x0801"
+					}
+				]
+			},
+			{
+				"name": "Record Index 47",
+				"fields": [
+					{
+						"name": "Trigger Event",
+						"start position": 0,
+						"end position": 7,
+						"value (EDITABLE)": "0x57",
+						"value description": "I2C_CNTLR_EVENT__USB3_EVENT_UD"
+					},
+					{
+						"name": "Data Length",
+						"start position": 8,
+						"end position": 12,
+						"value (EDITABLE)": "0x2",
+						"value description": "2"
+					},
+					{
+						"name": "Target Address Index",
+						"start position": 13,
+						"end position": 16,
+						"value (EDITABLE)": "0x1",
+						"value description": "1"
+					},
+					{
+						"name": "Priority",
+						"start position": 17,
+						"end position": 18,
+						"value (EDITABLE)": "0x0",
+						"value description": "0"
+					},
+					{
+						"name": "Orientation Independent",
+						"start position": 19,
+						"end position": 19,
+						"value (EDITABLE)": "0x0",
+						"value description": "false"
+					},
+					{
+						"name": "Data",
+						"start position": 24,
+						"end position": 511,
+						"value (EDITABLE)": "0x0801",
+						"value description": "0x0801"
+					}
+				]
+			},
+			{
+				"name": "Record Index 48",
+				"fields": [
+					{
+						"name": "Trigger Event",
+						"start position": 0,
+						"end position": 7,
+						"value (EDITABLE)": "0x5",
+						"value description": "I2C_CNTLR_EVENT__DP_CONFIG_ACE_UU"
+					},
+					{
+						"name": "Data Length",
+						"start position": 8,
+						"end position": 12,
+						"value (EDITABLE)": "0x2",
+						"value description": "2"
+					},
+					{
+						"name": "Target Address Index",
+						"start position": 13,
+						"end position": 16,
+						"value (EDITABLE)": "0x1",
+						"value description": "1"
+					},
+					{
+						"name": "Priority",
+						"start position": 17,
+						"end position": 18,
+						"value (EDITABLE)": "0x0",
+						"value description": "0"
+					},
+					{
+						"name": "Orientation Independent",
+						"start position": 19,
+						"end position": 19,
+						"value (EDITABLE)": "0x0",
+						"value description": "false"
+					},
+					{
+						"name": "Data",
+						"start position": 24,
+						"end position": 511,
+						"value (EDITABLE)": "0x0801",
+						"value description": "0x0801"
+					}
+				]
+			},
+			{
+				"name": "Record Index 49",
+				"fields": [
+					{
+						"name": "Trigger Event",
+						"start position": 0,
+						"end position": 7,
+						"value (EDITABLE)": "0x6",
+						"value description": "I2C_CNTLR_EVENT__DP_CONFIG_ACE_UD"
+					},
+					{
+						"name": "Data Length",
+						"start position": 8,
+						"end position": 12,
+						"value (EDITABLE)": "0x2",
+						"value description": "2"
+					},
+					{
+						"name": "Target Address Index",
+						"start position": 13,
+						"end position": 16,
+						"value (EDITABLE)": "0x1",
+						"value description": "1"
+					},
+					{
+						"name": "Priority",
+						"start position": 17,
+						"end position": 18,
+						"value (EDITABLE)": "0x0",
+						"value description": "0"
+					},
+					{
+						"name": "Orientation Independent",
+						"start position": 19,
+						"end position": 19,
+						"value (EDITABLE)": "0x0",
+						"value description": "false"
+					},
+					{
+						"name": "Data",
+						"start position": 24,
+						"end position": 511,
+						"value (EDITABLE)": "0x0801",
+						"value description": "0x0801"
+					}
+				]
+			},
+			{
+				"name": "Record Index 50",
+				"fields": [
+					{
+						"name": "Trigger Event",
+						"start position": 0,
+						"end position": 7,
+						"value (EDITABLE)": "0x7",
+						"value description": "I2C_CNTLR_EVENT__DP_CONFIG_BDF_UU"
+					},
+					{
+						"name": "Data Length",
+						"start position": 8,
+						"end position": 12,
+						"value (EDITABLE)": "0x2",
+						"value description": "2"
+					},
+					{
+						"name": "Target Address Index",
+						"start position": 13,
+						"end position": 16,
+						"value (EDITABLE)": "0x1",
+						"value description": "1"
+					},
+					{
+						"name": "Priority",
+						"start position": 17,
+						"end position": 18,
+						"value (EDITABLE)": "0x0",
+						"value description": "0"
+					},
+					{
+						"name": "Orientation Independent",
+						"start position": 19,
+						"end position": 19,
+						"value (EDITABLE)": "0x0",
+						"value description": "false"
+					},
+					{
+						"name": "Data",
+						"start position": 24,
+						"end position": 511,
+						"value (EDITABLE)": "0x0801",
+						"value description": "0x0801"
+					}
+				]
+			},
+			{
+				"name": "Record Index 51",
+				"fields": [
+					{
+						"name": "Trigger Event",
+						"start position": 0,
+						"end position": 7,
+						"value (EDITABLE)": "0x8",
+						"value description": "I2C_CNTLR_EVENT__DP_CONFIG_BDF_UD"
+					},
+					{
+						"name": "Data Length",
+						"start position": 8,
+						"end position": 12,
+						"value (EDITABLE)": "0x2",
+						"value description": "2"
+					},
+					{
+						"name": "Target Address Index",
+						"start position": 13,
+						"end position": 16,
+						"value (EDITABLE)": "0x1",
+						"value description": "1"
+					},
+					{
+						"name": "Priority",
+						"start position": 17,
+						"end position": 18,
+						"value (EDITABLE)": "0x0",
+						"value description": "0"
+					},
+					{
+						"name": "Orientation Independent",
+						"start position": 19,
+						"end position": 19,
+						"value (EDITABLE)": "0x0",
+						"value description": "false"
+					},
+					{
+						"name": "Data",
+						"start position": 24,
+						"end position": 511,
+						"value (EDITABLE)": "0x0801",
+						"value description": "0x0801"
+					}
+				]
+			},
+			{
+				"name": "Record Index 52",
+				"fields": [
+					{
+						"name": "Trigger Event",
+						"start position": 0,
+						"end position": 7,
 						"value (EDITABLE)": "0x56",
 						"value description": "I2C_CNTLR_EVENT__USB3_EVENT_UU"
 					},
@@ -20667,7 +21025,7 @@
 				]
 			},
 			{
-				"name": "Record Index 46",
+				"name": "Record Index 53",
 				"fields": [
 					{
 						"name": "Trigger Event",
@@ -20714,7 +21072,7 @@
 				]
 			},
 			{
-				"name": "Record Index 47",
+				"name": "Record Index 54",
 				"fields": [
 					{
 						"name": "Trigger Event",
@@ -20761,7 +21119,7 @@
 				]
 			},
 			{
-				"name": "Record Index 48",
+				"name": "Record Index 55",
 				"fields": [
 					{
 						"name": "Trigger Event",
@@ -20808,7 +21166,7 @@
 				]
 			},
 			{
-				"name": "Record Index 49",
+				"name": "Record Index 56",
 				"fields": [
 					{
 						"name": "Trigger Event",
@@ -20855,7 +21213,7 @@
 				]
 			},
 			{
-				"name": "Record Index 50",
+				"name": "Record Index 57",
 				"fields": [
 					{
 						"name": "Trigger Event",
@@ -20902,7 +21260,7 @@
 				]
 			},
 			{
-				"name": "Record Index 51",
+				"name": "Record Index 58",
 				"fields": [
 					{
 						"name": "Trigger Event",
@@ -20949,7 +21307,7 @@
 				]
 			},
 			{
-				"name": "Record Index 52",
+				"name": "Record Index 59",
 				"fields": [
 					{
 						"name": "Trigger Event",
@@ -20996,7 +21354,7 @@
 				]
 			},
 			{
-				"name": "Record Index 53",
+				"name": "Record Index 60",
 				"fields": [
 					{
 						"name": "Trigger Event",
@@ -21043,7 +21401,7 @@
 				]
 			},
 			{
-				"name": "Record Index 54",
+				"name": "Record Index 61",
 				"fields": [
 					{
 						"name": "Trigger Event",
@@ -21090,7 +21448,7 @@
 				]
 			},
 			{
-				"name": "Record Index 55",
+				"name": "Record Index 62",
 				"fields": [
 					{
 						"name": "Trigger Event",
@@ -21137,7 +21495,7 @@
 				]
 			},
 			{
-				"name": "Record Index 56",
+				"name": "Record Index 63",
 				"fields": [
 					{
 						"name": "Trigger Event",
@@ -21271,39 +21629,46 @@
 				"Record Index 43"
 			],
 			"Configuration 21": [
-				"Record Index 44"
-			],
-			"Configuration 22": [
-				"Record Index 45"
-			],
-			"Configuration 23": [
-				"Record Index 46"
-			],
-			"Configuration 24": [
+				"Record Index 44",
+				"Record Index 45",
+				"Record Index 46",
 				"Record Index 47",
-				"Record Index 48"
-			],
-			"Configuration 25": [
-				"Record Index 49"
-			],
-			"Configuration 26": [
-				"Record Index 50"
-			],
-			"Configuration 27": [
+				"Record Index 48",
+				"Record Index 49",
+				"Record Index 50",
 				"Record Index 51"
 			],
-			"Configuration 28": [
+			"Configuration 22": [
 				"Record Index 52"
 			],
-			"Configuration 29": [
-				"Record Index 53",
-				"Record Index 54"
+			"Configuration 23": [
+				"Record Index 53"
 			],
-			"Configuration 30": [
+			"Configuration 24": [
+				"Record Index 54",
 				"Record Index 55"
 			],
-			"Configuration 31": [
+			"Configuration 25": [
 				"Record Index 56"
+			],
+			"Configuration 26": [
+				"Record Index 57"
+			],
+			"Configuration 27": [
+				"Record Index 58"
+			],
+			"Configuration 28": [
+				"Record Index 59"
+			],
+			"Configuration 29": [
+				"Record Index 60",
+				"Record Index 61"
+			],
+			"Configuration 30": [
+				"Record Index 62"
+			],
+			"Configuration 31": [
+				"Record Index 63"
 			]
 		},
 		"configuration port mapping": {
