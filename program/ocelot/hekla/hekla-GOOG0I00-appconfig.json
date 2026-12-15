@@ -49,8 +49,8 @@
 								"name": "Customer Use Word 2",
 								"start position": 32,
 								"end position": 63,
-								"value (EDITABLE)": "0x30334930",
-								"value description": "0x30334930"
+								"value (EDITABLE)": "0x30344930",
+								"value description": "0x30344930"
 							}
 						]
 					},
@@ -1869,8 +1869,8 @@
 								"name": "Maximum Current",
 								"start position": 24,
 								"end position": 33,
-								"value (EDITABLE)": "0x96",
-								"value description": "1.5 A"
+								"value (EDITABLE)": "0x12c",
+								"value description": "3 A"
 							},
 							{
 								"name": "Voltage",
@@ -4291,8 +4291,8 @@
 								"name": "No Capabality Mismatch",
 								"start position": 3,
 								"end position": 3,
-								"value (EDITABLE)": "0x1",
-								"value description": "The capability mismatch bit will not be asserted"
+								"value (EDITABLE)": "0x0",
+								"value description": "The capability mismatch bit will be asserted to indicate to the attached source that more power is desired"
 							},
 							{
 								"name": "Auto Compute Sink Min Voltage",
@@ -4319,15 +4319,15 @@
 								"name": "Auto Disable Input for Sink Standby",
 								"start position": 7,
 								"end position": 7,
-								"value (EDITABLE)": "0x0",
-								"value description": "False"
+								"value (EDITABLE)": "0x1",
+								"value description": "True"
 							},
 							{
 								"name": "Auto Disable Input for Sink Standby in DBM",
 								"start position": 8,
 								"end position": 8,
-								"value (EDITABLE)": "0x0",
-								"value description": "False"
+								"value (EDITABLE)": "0x1",
+								"value description": "True"
 							},
 							{
 								"name": "Auto Enable Standby SRDY",
@@ -6559,8 +6559,8 @@
 								"name": "Internal Battery Present",
 								"start position": 90,
 								"end position": 90,
-								"value (EDITABLE)": "0x0",
-								"value description": "False"
+								"value (EDITABLE)": "0x1",
+								"value description": "True"
 							},
 							{
 								"name": "Number Fixed Batteries",
@@ -6580,8 +6580,8 @@
 								"name": "Source PDP",
 								"start position": 104,
 								"end position": 110,
-								"value (EDITABLE)": "0x8",
-								"value description": "8 W"
+								"value (EDITABLE)": "0xf",
+								"value description": "15 W"
 							},
 							{
 								"name": "Source EPR PDP",
@@ -7091,8 +7091,8 @@
 								"name": "Sink Minimum PDP",
 								"start position": 64,
 								"end position": 71,
-								"value (EDITABLE)": "0x7",
-								"value description": "7 W"
+								"value (EDITABLE)": "0xf",
+								"value description": "15 W"
 							},
 							{
 								"name": "Sink Operational PDP",
@@ -7105,8 +7105,8 @@
 								"name": "Sink Maximum PDP",
 								"start position": 80,
 								"end position": 87,
-								"value (EDITABLE)": "0xf",
-								"value description": "15 W"
+								"value (EDITABLE)": "0x41",
+								"value description": "65 W"
 							},
 							{
 								"name": "EPR Sink Minimum PDP",
@@ -9317,8 +9317,8 @@
 								"name": "Customer Use Word 2",
 								"start position": 32,
 								"end position": 63,
-								"value (EDITABLE)": "0x30334930",
-								"value description": "0x30334930"
+								"value (EDITABLE)": "0x30344930",
+								"value description": "0x30344930"
 							}
 						]
 					},
@@ -11137,8 +11137,8 @@
 								"name": "Maximum Current",
 								"start position": 24,
 								"end position": 33,
-								"value (EDITABLE)": "0x96",
-								"value description": "1.5 A"
+								"value (EDITABLE)": "0x12c",
+								"value description": "3 A"
 							},
 							{
 								"name": "Voltage",
@@ -13559,8 +13559,8 @@
 								"name": "No Capabality Mismatch",
 								"start position": 3,
 								"end position": 3,
-								"value (EDITABLE)": "0x1",
-								"value description": "The capability mismatch bit will not be asserted"
+								"value (EDITABLE)": "0x0",
+								"value description": "The capability mismatch bit will be asserted to indicate to the attached source that more power is desired"
 							},
 							{
 								"name": "Auto Compute Sink Min Voltage",
@@ -13587,15 +13587,15 @@
 								"name": "Auto Disable Input for Sink Standby",
 								"start position": 7,
 								"end position": 7,
-								"value (EDITABLE)": "0x0",
-								"value description": "False"
+								"value (EDITABLE)": "0x1",
+								"value description": "True"
 							},
 							{
 								"name": "Auto Disable Input for Sink Standby in DBM",
 								"start position": 8,
 								"end position": 8,
-								"value (EDITABLE)": "0x0",
-								"value description": "False"
+								"value (EDITABLE)": "0x1",
+								"value description": "True"
 							},
 							{
 								"name": "Auto Enable Standby SRDY",
@@ -15827,8 +15827,8 @@
 								"name": "Internal Battery Present",
 								"start position": 90,
 								"end position": 90,
-								"value (EDITABLE)": "0x0",
-								"value description": "False"
+								"value (EDITABLE)": "0x1",
+								"value description": "True"
 							},
 							{
 								"name": "Number Fixed Batteries",
@@ -15848,8 +15848,8 @@
 								"name": "Source PDP",
 								"start position": 104,
 								"end position": 110,
-								"value (EDITABLE)": "0x8",
-								"value description": "8 W"
+								"value (EDITABLE)": "0xf",
+								"value description": "15 W"
 							},
 							{
 								"name": "Source EPR PDP",
@@ -16359,8 +16359,8 @@
 								"name": "Sink Minimum PDP",
 								"start position": 64,
 								"end position": 71,
-								"value (EDITABLE)": "0x7",
-								"value description": "7 W"
+								"value (EDITABLE)": "0xf",
+								"value description": "15 W"
 							},
 							{
 								"name": "Sink Operational PDP",
@@ -16373,8 +16373,8 @@
 								"name": "Sink Maximum PDP",
 								"start position": 80,
 								"end position": 87,
-								"value (EDITABLE)": "0xf",
-								"value description": "15 W"
+								"value (EDITABLE)": "0x41",
+								"value description": "65 W"
 							},
 							{
 								"name": "EPR Sink Minimum PDP",
